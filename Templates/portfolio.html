@@ -3,56 +3,119 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Eugine Portfolio</title>
+    <link rel="stylesheet" href="../Styles/bootstrap-5.0.2-dist (1)/bootstrap-5.0.2-dist/css/bootstrap.css">
+    <link rel="stylesheet" href="../Styles/styles.css">
 </head>
 <body>
-     <div class="container">
-        <div class="row">
-            <div class="col">
-                <div class="nav-1">
-    <a href="#" class="navbar-Home"><img src="images/images.jpeg" alt="" width="60">Home
-   </a>
-   <ul ><li class="navbar-item">
-    <a href="#" class="nav-link active " aria-current="page">Home</a>
-   </li>
-   <li class="nav-items"> 
-    <a href="../Templates/About-me.html">About me</a>
-   </li><br>
-   <br>
-   <br>
-      <li class="nav-items"> 
-    <a href="../Templates/Resume.html">Resume</a>
-   </li>  
-   <br>
-   <br>
-   <br>
-   <li> 
-    <a href="../Templates/Talks.html">Talks</a>
-   </li>   <li> <br>
-    <br> 
-    <br><br>
-
-    <a href="../Templates/portfolio.html">Portfolio</a>
-   </li>
-    </li> 
-    
-    <br> 
-    <br><br><li> 
-    <a href="../Templates/Blog.html">Blog</a>
-   </li>
-   <br> 
-    <br><br>
-
-    </li>   <li> 
-    <a href="../Templates/contact.html" class="nav-link">contant</a>
-   </li></ul> 
-  </div> </div> 
-     <div class="col">
-            <img src="../images/c57e8b29-91b7-4f83-a49b-aa9323ebbef8.jpeg"  class="rounded-circle"alt="" width="450px"><h1>Eugine Chris</h1>  <br> A front end Developer 
-   <br> <button class="btn btn-outline-secondary" disabled> <a href="Templates/Resume.html"></a>Download CV </button>
-    </div>  
-
+    <header class="bg-dark py-3 shadow-sm">
+        <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
+            <a class="navbar-brand text-white fw-bold d-flex align-items-center gap-2" href="portfolio.html">
+                <img src="../images/images.jpeg" alt="Eugine logo" width="50" class="rounded-circle">
+                Eugine Chris
+            </a>
+            <nav class="nav gap-3 flex-wrap justify-content-center">
+                <a class="nav-link text-white" href="About-me.html">About me</a>
+                <a class="nav-link text-white" href="Resume.html">Resume</a>
+                <a class="nav-link text-white" href="Talks.html">Talks</a>
+                <a class="nav-link active text-white" href="portfolio.html">Portfolio</a>
+                <a class="nav-link text-white" href="Blog.html">Blog</a>
+                <a class="nav-link text-white" href="contact.html">Contact</a>
+            </nav>
         </div>
-    </div>
+    </header>
+
+    <main class="container my-5">
+        <section class="hero-section p-4 p-md-5 rounded-4 shadow-sm mb-5">
+            <div class="row align-items-center gx-5">
+                <div class="col-lg-6 text-white">
+                    <span class="badge bg-primary mb-3">Portfolio</span>
+                    <h1 class="display-5 fw-bold">Creative web experiences built for modern users.</h1>
+                    <p class="lead text-white-75">I design and develop front-end solutions that are polished, responsive, and easy to navigate. Explore my work, see what I’ve built, and connect for your next project.</p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="Resume.html" class="btn btn-primary btn-lg">Download CV</a>
+                        <a href="contact.html" class="btn btn-outline-light btn-lg">Contact me</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center mt-4 mt-lg-0">
+                    <img src="../images/c57e8b29-91b7-4f83-a49b-aa9323ebbef8.jpeg" alt="Eugine Chris" class="img-fluid rounded-4 shadow-lg hero-image">
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-5">
+            <div class="d-flex align-items-center justify-content-between mb-4">
+                <div>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <p class="text-secondary">A selection of recent work that demonstrates my approach to responsive design and usability.</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="card project-card h-100 shadow-sm border-0">
+                        <div class="card-body">
+                            <h5 class="card-title">Web App Dashboard</h5>
+                            <p class="card-text text-secondary">Modern dashboard layout with intuitive controls, mobile-friendly grids, and polished UI components.</p>
+                            <a href="#" class="text-primary">View project</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card project-card h-100 shadow-sm border-0">
+                        <div class="card-body">
+                            <h5 class="card-title">Portfolio Landing Page</h5>
+                            <p class="card-text text-secondary">Stylish portfolio landing page built with Bootstrap and custom animation for a standout first impression.</p>
+                            <a href="#" class="text-primary">View project</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card project-card h-100 shadow-sm border-0">
+                        <div class="card-body">
+                            <h5 class="card-title">Interactive Blog Layout</h5>
+                            <p class="card-text text-secondary">Clean content experience designed to make articles easy to scan and delightful to read on any device.</p>
+                            <a href="#" class="text-primary">View project</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card project-card h-100 shadow-sm border-0">
+                        <div class="card-body">
+                            <h5 class="card-title">Personal Brand Website</h5>
+                            <p class="card-text text-secondary">Consistent branding, strong visuals, and a professional presentation tailored for creatives and technologists.</p>
+                            <a href="#" class="text-primary">View project</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="skills-section p-4 rounded-4 shadow-sm bg-dark">
+            <div class="row text-center text-md-start align-items-center">
+                <div class="col-md-8">
+                    <h2 class="section-title text-white">Skills & Tools</h2>
+                    <p class="text-secondary">Front-end development using responsive design, Bootstrap, HTML, CSS, JavaScript, and visual polish.</p>
+                </div>
+                <div class="col-md-4 mt-3 mt-md-0">
+                    <div class="d-flex flex-wrap gap-2 justify-content-center justify-content-md-end">
+                        <span class="badge bg-secondary py-2 px-3">HTML</span>
+                        <span class="badge bg-secondary py-2 px-3">CSS</span>
+                        <span class="badge bg-secondary py-2 px-3">JavaScript</span>
+                        <span class="badge bg-secondary py-2 px-3">Bootstrap</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center small">
+            © 2026 Eugine Chris · Crafted with Bootstrap and custom style.
+        </div>
+    </footer>
+
+    <!-- JavaScript Links -->
+    <script src="../Styles/bootstrap-5.0.2-dist (1)/bootstrap-5.0.2-dist/js/bootstrap.bundle.js"></script>
+    <script src="../scripts/main.js"></script>
 </body>
 </html>

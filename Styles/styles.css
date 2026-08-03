@@ -1,9 +1,73 @@
-*{
-    background: black;
-    color: beige;
+body {
+    background: #0b1220;
+    color: #f1f4f8;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
 }
-.a{
+
+a {
+    color: #62b1ff;
     text-decoration: none;
-    color: azure;
-    border: 0cqmax;
+}
+
+a:hover {
+    color: #a3d7ff;
+    text-decoration: none;
+}
+
+header {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.nav-link {
+    color: #f8fafc;
+    transition: color 0.2s ease;
+}
+
+.nav-link.active,
+.nav-link:hover {
+    color: #82cfff;
+}
+
+.hero-section {
+    background: linear-gradient(135deg, rgba(18, 52, 86, 0.95), rgba(15, 23, 42, 0.95));
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.hero-image,
+.about-image,
+.profile-image {
+    max-width: 100%;
+    object-fit: cover;
+    position: relative;
+    display: block;
+}
+
+.project-card,
+.profile-card,
+.sidebar-card,
+.blog-card {
+    background: #111827;
+}
+
+.card-title {
+    color: #ffffff;
+}
+
+.section-title {
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+}
+
+footer {
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+@media (max-width: 767px) {
+    .navbar-brand,
+    .nav {
+        justify-content: center;
+        text-align: center;
+    }
 }

@@ -3,57 +3,123 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Eugine Chris - Portfolio</title>
     <link rel="stylesheet" href="Styles/bootstrap-5.0.2-dist (1)/bootstrap-5.0.2-dist/css/bootstrap.css">
-<link rel="stylesheet" href="Styles/styles.css">
+    <link rel="stylesheet" href="Styles/styles.css">
+    <style>
+        .nav-item-link {
+            color: #a3d7ff;
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+
+        .nav-item-link:hover {
+            color: #62b1ff;
+            transform: translateX(10px);
+        }
+
+        .hero-section {
+            padding: 60px 0;
+            background: linear-gradient(135deg, rgba(18, 52, 86, 0.5), rgba(15, 23, 42, 0.5));
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 6px 10px;
+            border-radius: 5px;
+            font-weight: 600;
+        }
+    </style>
 </head>
 <body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg bg-dark shadow-sm sticky-top">
+        <div class="container">
+            <a href="#" class="navbar-brand fw-bold text-primary d-flex align-items-center gap-2">
+                <img src="images/images.jpeg" alt="Eugine logo" width="45" class="rounded-circle">
+                Eugine Chris
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a href="#" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="Templates/About-me.html" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="Templates/Resume.html" class="nav-link">Resume</a></li>
+                    <li class="nav-item"><a href="Templates/portfolio.html" class="nav-link">Portfolio</a></li>
+                    <li class="nav-item"><a href="Templates/Blog.html" class="nav-link">Blog</a></li>
+                    <li class="nav-item"><a href="Templates/Talks.html" class="nav-link">Talks</a></li>
+                    <li class="nav-item"><a href="Templates/contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
     <div class="container">
-        <div class="row">
-            <div class="col-1">
-   <div class="nav-1">
-    <a href="#" class="navbar-Home"><img src="images/images.jpeg" alt="" width="60">Home
-   </a>
-   <ul ><li class="navbar-item">
-    <a href="#" class="nav-link active " aria-current="page">Home</a>
-   </li>
-   <li class="nav-items"> 
-    <a href="Templates/About-me.html">About me</a>
-   </li><br>
-   <br>
-   <br>
-   <br>
-      <li class="nav-items"> 
-    <a href="Templates/Resume.html">Resume</a>
-   </li>  <br>
-   <br>
-   <br>  <li> 
-    <a href="Templates/Talks.html">Talks</a>
-   </li>   <br>
-   <br>
-   <br> <li> 
-    <a href="Templates/portfolio.html">Portfolio</a>
-   </li>
-    </li>   <br>
-   <br>
-   <br> <li> 
-    <a href="Templates/Blog.html">Blog</a>
-   </li>
-    </li>  <br>
-   <br>
-   <br>  <li> 
-    <a href="Templates/contact.html" class="nav-link">contant</a>
-   </li></ul>
-</div>
-    </div> 
-    <div class="col-4">
-        <div style="background: gray;" ><img src="images/c57e8b29-91b7-4f83-a49b-aa9323ebbef8.jpeg"  class="rounded-circle"alt="" width="450px"><h1>Eugine Chris</h1>  <br> A front end Developer 
-   <br> <button> <a href="Templates/Resume.html"></a>Download CV </button>
-    </div>
-</div>
-       <div class="col-7"> <br> <br> <br> <br> <br> <br> <br><h1>Eugine Chris</h1><br> A front end Developer </div> 
+        <div class="row align-items-center">
+            <div class="col-lg-5 text-center mb-4 mb-lg-0">
+                <img src="images/c57e8b29-91b7-4f83-a49b-aa9323ebbef8.jpeg" class="rounded-circle hero-image shadow-lg" alt="Eugine Chris" width="350" style="max-width: 100%; height: auto;">
+                <h1 class="mt-4 display-6 fw-bold">Eugine Chris</h1>
+                <p class="lead mb-4">Machine Intelligence Specialist & Front-End Developer</p>
+                <a href="Templates/Resume.html" class="btn btn-primary btn-lg">📥 Download CV</a>
+            </div>
+            <div class="col-lg-7">
+                <div class="nav-sidebar card shadow-lg p-4 bg-dark border-0" style="border-left: 5px solid #62b1ff;">
+                    <h3 class="mb-4 text-light">Quick Navigation</h3>
+                    <ul class="list-unstyled">
+                        <li class="mb-3">
+                            <a href="#" class="nav-item-link d-inline-block text-decoration-none">
+                                <span class="badge bg-primary me-2">🏠</span>Home
+                            </a>
+                        </li>
+                        <li class="mb-3">
+                            <a href="Templates/About-me.html" class="nav-item-link d-inline-block text-decoration-none">
+                                <span class="badge bg-success me-2">👤</span>About Me
+                            </a>
+                        </li>
+                        <li class="mb-3">
+                            <a href="Templates/Resume.html" class="nav-item-link d-inline-block text-decoration-none">
+                                <span class="badge bg-info me-2">📄</span>Resume
+                            </a>
+                        </li>
+                        <li class="mb-3">
+                            <a href="Templates/portfolio.html" class="nav-item-link d-inline-block text-decoration-none">
+                                <span class="badge bg-warning me-2">💼</span>Portfolio
+                            </a>
+                        </li>
+                        <li class="mb-3">
+                            <a href="Templates/Blog.html" class="nav-item-link d-inline-block text-decoration-none">
+                                <span class="badge bg-danger me-2">📝</span>Blog
+                            </a>
+                        </li>
+                        <li class="mb-3">
+                            <a href="Templates/Talks.html" class="nav-item-link d-inline-block text-decoration-none">
+                                <span class="badge bg-purple me-2">🎤</span>Talks
+                            </a>
+                        </li>
+                        <li>
+                            <a href="Templates/contact.html" class="nav-item-link d-inline-block text-decoration-none">
+                                <span class="badge bg-secondary me-2">📧</span>Contact
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
         </div>
     </div>
-    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center small">
+            © 2026 Eugine Chris · Machine Intelligence Specialist & Front-End Developer
+        </div>
+    </footer>
+
+    <!-- JavaScript Links -->
+    <script src="Styles/bootstrap-5.0.2-dist (1)/bootstrap-5.0.2-dist/js/bootstrap.bundle.js"></script>
+    <script src="scripts/main.js"></script>
 </body>
 </html>

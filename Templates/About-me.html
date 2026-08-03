@@ -3,48 +3,72 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About me</title>
+    <title>About Me</title>
     <link rel="stylesheet" href="../Styles/bootstrap-5.0.2-dist (1)/bootstrap-5.0.2-dist/css/bootstrap.css">
-<link rel="stylesheet" href="../Styles/styles.css">
+    <link rel="stylesheet" href="../Styles/styles.css">
 </head>
-<body><div class="container">
- <div class="row">
-<div class="col">
-     <div class="nav-1">
-    <a href="#" class="navbar-Home"><img src="images/images.jpeg" alt="" width="60">Home
-   </a>
-   <ul ><li class="navbar-item">
-    <a href="#" class="nav-link active " aria-current="page">Home</a>
-   </li>
-   <li class="nav-items"> 
-    <a href="../Templates/About-me.html">About me</a>
-   </li>
-      <li class="nav-items"> 
-    <a href="../Templates/Resume.html">Resume</a>
-   </li>   <li> 
-    <a href="../Templates/Talks.html">Talks</a>
-   </li>   <li> 
-    <a href="../Templates/portfolio.html">Portfolio</a>
-   </li>
-    </li>   <li> 
-    <a href="../Templates/Blog.html">Blog</a>
-   </li>
-    </li>   <li> 
-    <a href="../Templates/contact.html" class="nav-link">contant</a>
-   </li></ul>
-    </div>
-       </div>
-        <div class="col">
-            <img src="../images/c57e8b29-91b7-4f83-a49b-aa9323ebbef8.jpeg"  class="rounded-circle"alt="" width="450px"><h1>Eugine Chris</h1>  <br> A front end Developer 
-   <br> <button class="btn btn-outline-secondary" disabled> <a href="Templates/Resume.html"></a>Download CV </button>
-    </div>    
-            <div class="col">
-  <h1>About Me
-</h1>
-  Eugine Chris is a Machine Intelligence Specialist and Machine Learning Researcher, he is also interested in autonomous digital brains and passionate about Mind and Universe. He is strategically utilizing his proficient knowledge in Mathematics, Electronics, and Computer Science to bring impactful technological changes. He is a self motivated person with excellent understanding of predictive thinking, operation and analytics tools for effective analysis of data. He has applied these techniques in broad areas. He is a fast learner,<br> highly analytical, process, and solution-oriented person.
- </div>
+<body>
+    <header class="bg-dark py-3 shadow-sm">
+        <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
+            <a class="navbar-brand text-white fw-bold d-flex align-items-center gap-2" href="portfolio.html">
+                <img src="../images/images.jpeg" alt="Eugine logo" width="50" class="rounded-circle">
+                Eugine Chris
+            </a>
+            <nav class="nav gap-3 flex-wrap justify-content-center">
+                <a class="nav-link text-white" href="About-me.html">About me</a>
+                <a class="nav-link text-white" href="Resume.html">Resume</a>
+                <a class="nav-link text-white" href="Talks.html">Talks</a>
+                <a class="nav-link text-white" href="portfolio.html">Portfolio</a>
+                <a class="nav-link text-white" href="Blog.html">Blog</a>
+                <a class="nav-link text-white" href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
 
-   </div>
-  </div>
+    <main class="container my-5">
+        <div class="row g-5 align-items-center">
+            <div class="col-lg-4 text-center">
+                <img src="../images/c57e8b29-91b7-4f83-a49b-aa9323ebbef8.jpeg" alt="Eugine Chris" class="img-fluid rounded-4 shadow-lg about-image mb-4">
+                <a href="Resume.html" class="btn btn-primary btn-lg">Download CV</a>
+            </div>
+            <div class="col-lg-8">
+                <span class="badge bg-primary mb-3">About Me</span>
+                <h1 class="display-5 fw-bold">Building intelligent, user-focused digital experiences.</h1>
+                <p class="lead text-secondary">I combine front-end development, machine intelligence principles, and strong analytical skills to create web solutions that are smart, reliable, and visually engaging.</p>
+                <p class="text-white-75">I am a Machine Intelligence Specialist and researcher with deep interest in autonomous digital systems. I use mathematics, electronics, and computer science to deliver impactful technologies. I am motivated by predictive thinking, analytics, and elegant problem solving.</p>
+            </div>
+        </div>
+
+        <section class="mt-5">
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="card profile-card shadow-sm border-0 h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Experience</h5>
+                            <p class="card-text text-secondary">I have applied web development and AI techniques in broad areas, focusing on practical implementation and continuous improvement. My work is centered on creating intuitive and meaningful user experiences.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card profile-card shadow-sm border-0 h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Approach</h5>
+                            <p class="card-text text-secondary">I am fast-learning, analytical, and process-oriented. I solve problems by combining design thinking with data-driven insights, delivering results that feel both modern and functional.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center small">
+            © 2026 Eugine Chris · Crafted with Bootstrap and custom style.
+        </div>
+    </footer>
+
+    <!-- JavaScript Links -->
+    <script src="../Styles/bootstrap-5.0.2-dist (1)/bootstrap-5.0.2-dist/js/bootstrap.bundle.js"></script>
+    <script src="../scripts/main.js"></script>
 </body>
 </html>

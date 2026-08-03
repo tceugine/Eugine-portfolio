@@ -3,58 +3,101 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Eugine Portfolio | Blog</title>
     <link rel="stylesheet" href="../Styles/bootstrap-5.0.2-dist (1)/bootstrap-5.0.2-dist/css/bootstrap.css">
-<link rel="stylesheet" href="../Styles/styles.css">
+    <link rel="stylesheet" href="../Styles/styles.css">
 </head>
 <body>
-    <div class="container">
-        <div class="row">
-            <div class="col">
-                <div class="nav-1">
-    <a href="#" class="navbar-Home"><img src="images/images.jpeg" alt="" width="60">Home
-   </a>
-   <ul ><li class="navbar-item">
-    <a href="#" class="nav-link active " aria-current="page">Home</a>
-   </li>
-   <li class="nav-items"> 
-    <a href="../Templates/About-me.html">About me</a>
-   </li><br>
-   <br>
-   <br>
-      <li class="nav-items"> 
-    <a href="../Templates/Resume.html">Resume</a>
-   </li>  
-   <br>
-   <br>
-   <br>
-   <li> 
-    <a href="../Templates/Talks.html">Talks</a>
-   </li>   <li> <br>
-    <br> 
-    <br><br>
-
-    <a href="../Templates/portfolio.html">Portfolio</a>
-   </li>
-    </li> 
-    
-    <br> 
-    <br><br><li> 
-    <a href="../Templates/Blog.html">Blog</a>
-   </li>
-   <br> 
-    <br><br>
-
-    </li>   <li> 
-    <a href="../Templates/contact.html" class="nav-link">contant</a>
-   </li></ul> 
-  </div> </div> 
-     <div class="col">
-            <img src="../images/c57e8b29-91b7-4f83-a49b-aa9323ebbef8.jpeg"  class="rounded-circle"alt="" width="450px"><h1>Eugine Chris</h1>  <br> A front end Developer 
-   <br> <button class="btn btn-outline-secondary" disabled> <a href="Templates/Resume.html"></a>Download CV </button>
-    </div>  
-
+    <header class="bg-dark py-3">
+        <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
+            <a class="navbar-brand text-white fw-bold d-flex align-items-center gap-2" href="../Templates/portfolio.html">
+                <img src="../images/images.jpeg" alt="Eugine logo" width="50" class="rounded-circle">
+                Eugine Chris
+            </a>
+            <nav class="nav gap-3 flex-wrap justify-content-center">
+                <a class="nav-link text-white" href="../Templates/About-me.html">About me</a>
+                <a class="nav-link text-white" href="../Templates/Resume.html">Resume</a>
+                <a class="nav-link text-white" href="../Templates/Talks.html">Talks</a>
+                <a class="nav-link text-white" href="../Templates/portfolio.html">Portfolio</a>
+                <a class="nav-link active text-white" href="../Templates/Blog.html">Blog</a>
+                <a class="nav-link text-white" href="../Templates/contact.html">Contact</a>
+            </nav>
         </div>
-    </div>
+    </header>
+
+    <main class="container my-5">
+        <div class="row gx-5">
+            <aside class="col-lg-4 mb-4">
+                <div class="card shadow-sm border-0 profile-card">
+                    <img src="../images/c57e8b29-91b7-4f83-a49b-aa9323ebbef8.jpeg" class="card-img-top rounded-circle mx-auto mt-4 profile-image" alt="Eugine Chris">
+                    <div class="card-body text-center">
+                        <h2 class="card-title mb-1">Eugine Chris</h2>
+                        <p class="text-muted mb-3">Front End Developer</p>
+                        <p class="small text-secondary px-3">I build clean, modern web experiences with HTML, CSS, JavaScript and Bootstrap. Explore the latest blog posts and portfolio highlights.</p>
+                        <a href="../Templates/Resume.html" class="btn btn-primary mt-3">Download CV</a>
+                    </div>
+                </div>
+                <div class="card shadow-sm border-0 mt-4 sidebar-card">
+                    <div class="card-body">
+                        <h5 class="card-title">Quick links</h5>
+                        <ul class="list-unstyled sidebar-nav mb-0">
+                            <li><a href="../Templates/About-me.html">About me</a></li>
+                            <li><a href="../Templates/Resume.html">Resume</a></li>
+                            <li><a href="../Templates/portfolio.html">Portfolio</a></li>
+                            <li><a href="../Templates/contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </aside>
+
+            <section class="col-lg-8">
+                <div class="mb-4">
+                    <span class="badge bg-primary mb-2">Blog</span>
+                    <h1 class="fw-bold">Latest Stories & Front-End Notes</h1>
+                    <p class="text-secondary">Insights on web design, CSS tricks, developer workflow, and portfolio updates.</p>
+                </div>
+
+                <div class="row g-4">
+                    <article class="col-md-6">
+                        <div class="card blog-card h-100 shadow-sm border-0">
+                            <div class="card-body">
+                                <h5 class="card-title">Designing responsive interfaces</h5>
+                                <p class="card-text text-secondary">Practical tips for building layouts that look great on mobile, tablet, and desktop with Bootstrap and custom CSS.</p>
+                                <a href="#" class="stretched-link text-primary">Read more</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="col-md-6">
+                        <div class="card blog-card h-100 shadow-sm border-0">
+                            <div class="card-body">
+                                <h5 class="card-title">Improving page load speed</h5>
+                                <p class="card-text text-secondary">How to optimize images, reduce render-blocking resources, and keep your portfolio fast for visitors.</p>
+                                <a href="#" class="stretched-link text-primary">Read more</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="col-12">
+                        <div class="card blog-card shadow-sm border-0">
+                            <div class="card-body">
+                                <h5 class="card-title">A front-end developer’s toolkit</h5>
+                                <p class="card-text text-secondary">Discover the tools and workflow used to create modern websites, from VS Code to Git and browser debugging.</p>
+                                <a href="#" class="stretched-link text-primary">Read more</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center small">
+            © 2026 Eugine Chris · Crafted with Bootstrap and custom style.
+        </div>
+    </footer>
+
+    <!-- JavaScript Links -->
+    <script src="../Styles/bootstrap-5.0.2-dist (1)/bootstrap-5.0.2-dist/js/bootstrap.bundle.js"></script>
+    <script src="../scripts/main.js"></script>
 </body>
 </html>
